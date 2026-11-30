@@ -7,7 +7,7 @@ app = FastAPI(title="TabungKu API", version="0.1.0")
 
 @app.get("/")
 def beranda():
-    return {"pesan": "Selamat datang di TabungKu API. Dokumentasi: /docs"}
+    return {"pesan": "Selamat datang di TabungKu API milik Firaas Ferdinal - 20240801011: /docs"}
 
 
 @app.get("/health")
