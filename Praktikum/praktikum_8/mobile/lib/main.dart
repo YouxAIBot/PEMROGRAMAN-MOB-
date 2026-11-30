@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'models/kegiatan.dart';
 import 'pages/form_kegiatan_page.dart';
 import 'pages/shell_page.dart';
+import 'pages/status_server_page.dart'; // ✅ BARU
 import 'state/pengaturan.dart';
 
 Future<void> main() async {
@@ -37,6 +38,7 @@ class MyApp extends StatelessWidget {
           initialRoute: '/',
           routes: {
             '/': (_) => const ShellPage(),
+            '/status': (_) => const StatusServerPage(), // ✅ BARU
           },
           onGenerateRoute: (settings) {
             if (settings.name == '/form') {

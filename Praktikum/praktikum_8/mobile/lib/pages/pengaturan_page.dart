@@ -9,7 +9,6 @@ class PengaturanPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tema = Theme.of(context);
-
     return ListenableBuilder(
       listenable: Listenable.merge([themeMode, seedColor, targetHarian]),
       builder: (context, _) {
@@ -55,6 +54,16 @@ class PengaturanPage extends StatelessWidget {
                     ),
                   ),
               ],
+            ),
+            //menu menuju halaman Status Server
+            const Divider(height: 32),
+            ListTile(
+              contentPadding: EdgeInsets.zero,
+              leading: const Icon(Icons.dns),
+              title: const Text('Status server'),
+              subtitle: const Text('Periksa koneksi ke TabungKu API'),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => Navigator.pushNamed(context, '/status'),
             ),
           ],
         );
