@@ -1,0 +1,12 @@
+# Backup lokal, tidak perlu di-push
+_backup/
+
+# File rahasia (password database, dll.)
+.env
+
+# Sampah Python
+__pycache__/
+*.pyc
+
+# Pengaturan IDE (baru)
+.idea/
